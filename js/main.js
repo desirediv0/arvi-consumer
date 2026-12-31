@@ -1,5 +1,5 @@
-// Set the address that enquiries should go to, e.g. "name@company.in".
-const CONTACT_EMAIL = "";
+// Enquiries go to this address. It is also written in index.html (contact section and footer).
+const CONTACT_EMAIL = "Founder.arvigroup@gmail.com";
 
 const $ = (id) => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
